@@ -1,0 +1,7 @@
+__pycache__/
+*.exe
+*.db
+registros/
+autodialpro.json
+progreso.json
+no_llamar.txt
